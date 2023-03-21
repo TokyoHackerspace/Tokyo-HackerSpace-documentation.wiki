@@ -4,8 +4,8 @@ Some of this advice is for geeks and makers, while others are just great recomme
 Be advised, some of this information may quite outdated.
 
 * [Akihabara tour guide](https://www.tokyohackerspace.org/akihabara/)
-* [Helpful travel apps](/Travelers/apps)
-* [Gift ideas](/Travelers/gifts)
-* [Places to go](/Travelers/to_go)
-* [Resources for makers in Japan](/Travelers/Resources)
+* [Helpful travel apps](Travelers/apps)
+* [Gift ideas](Travelers/gifts)
+* [Places to go](Travelers/to_go)
+* [Resources for makers in Japan](Travelers/Resources)
 
