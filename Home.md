@@ -3,7 +3,7 @@ Though, this wiki has more than just tools and equipment documents.
 
 We have divided it roughly into 4 sections:
 
-* [Our Community](community)
-* [Class and Event notes](classes)
-* [Tools & Equipment docs](tools)
-* [Tips for maker travelers in Japan](travelers)
+* [Our Community](Community)
+* [Class and Event notes](Classes)
+* [Tools & Equipment docs](Tools)
+* [Tips for maker travelers in Japan](Travelers)
