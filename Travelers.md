@@ -7,5 +7,5 @@ Be advised, some of this information may quite outdated.
 * [Helpful travel apps](travelers/apps)
 * [Gift ideas](travelers/gifts)
 * [Places to go](travelers/to_go)
-* [Resources for makers in Japan](travelers/resources)
+* [Resources for makers in Japan](Travelers/Resources)
 
