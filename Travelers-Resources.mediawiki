@@ -1,0 +1,34 @@
+Finding maker and hackerspaces near you could be a pain, especially if Japanese is not your native language.
+We hope to provide some quick and easy links to aid you searching for spaces and other points of interest specific to makers in Japan.
+
+=Maker & Fab spaces=
+Perhaps the most complete index / map of maker and fab spaces in Japan is the [[https://www.google.com/maps/d/viewer?mid=1XG762okiPFJQcTgfuEGJDcBt0aw&ll|FabMap]].
+
+*[[https://hackerfarm.jp/|HackerFarm : Agriculture, Technology, Community]] A spinoff of THS co-founded by THS co-founder Akiba of [[https://freaklabs.org/|Freaklabs]]
+*[[http://fablabjapan.org/|Fablab Japan network of spaces]]
+*[[https://mono.jpn.com/|MONO co-working incubator in Odaiba]]
+
+==Spaces in Akihabara==
+There are several mini maker and fab spaces in Akihabara.
+[[https://hackerspace.connpass.com/|Akihabara Hackerspace]] is a small office lab in which you can rent table space for a day, and they occasionally host events.
+
+==Other highlighted spaces==
+Guesthouses and sharehouses are very popular in Japan for both short and long term residences, as it allows you to avoid the hassle and expenses associated long term renting, and you can enjoy the benefits of social activities with housemates. [[https://geekhouse.tumblr.com/|Geekhouse Project]] catalogs such living spaces that focus on makers and IT. 
+
+*[[https://numundo.org/center/japan/kamiyama-makerspace|Tokushima Prefecture, Kamiyama Makerspace]]
+
+
+==Lists and Articles==
+Media organizations often write reviews of the makerscene in Japan, and list the most recently active / open spaces. There may be a spot we missed in our links or above guides.
+
+*[[https://medium.com/postscript-on-the-societies-of-design/what-i-learned-from-visiting-fablab-makerspace-in-japan-8fd788120c7|Medium : What I learned from visiting Fablabs & Makerspaces in Japan]]
+*[[https://www.reddit.com/r/JapanTravel/comments/ejqc0m/has_anyone_visited_any_makerspaces_or/|Redit Travel : Has anyone visited any makerspaces or hackerspaces in Japan?]]
+*[[https://fabcross.jp/interview/20200225_techshop.html|Fabcross : TechShop Japan permanently closes]]
+
+=Shopping=
+*[[https://www.eevblog.com/forum/chat/the-akihabara-japan-electronics-store-master-list/|EEVBlog : The Akihabara Japan electronics store master list]]
+
+
+=Yearly Events=
+*[[https://www.facebook.com/t3garden/|Itabashi tsu tsu tsu GARDEN]] is a yearly event near THS which we participate in
+*[[https://www.avtokyo.org/|AVTokyo : No drink, No hack!]] is the Japanese community oriented Computer Security Short Conference
