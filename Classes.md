@@ -4,6 +4,8 @@ The following are links to class notes, github repositories, slideshows and vide
 ## Electronics
 [Basic Electronics: WTF is a resistor???](https://docs.google.com/presentation/d/0B7Bwm5DI5eb5ZWJmYjEyODUtM2M2OS00ZTZlLThkNmUtY2ZiOTIwYmU0NTU3/edit?usp=sharing&ouid=112239751304644835134&resourcekey=0-uTv899L0pqRQz8wZ4tBR8Q&rtpof=true&sd=true) was THS's very first event, long ago.
 
+This was reworked into a [version 2](https://github.com/TokyoHackerspace/Tokyo-HackerSpace-documentation/blob/main/Classes/Electronics/E101_V2_manual_0.pdf)
+
 ## Arduino
 * [Intro to Electronics & Programming with Arduino](https://docs.google.com/presentation/d/1AGUaBcAj-6XXUrf8t6lYVNnyHa97luTFkseNnyc_TqQ/edit?usp=sharing)
 
