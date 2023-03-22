@@ -10,7 +10,7 @@
 * [Laser Cutting](Classes#user-content-laser-cutting)
 # [Tools & Equipment](Tools)
 * [Laser Cutters](Tools#laser-cutters)
-* [Laser Cutters](Tools#3D Printers)
+* [3D Printers](Tools#3d-printers)
 * [Other Machines](Tools#other-machines)
 # [Shopping](Shopping)
 * [Metal](Shopping#metals-and-extrusion)
