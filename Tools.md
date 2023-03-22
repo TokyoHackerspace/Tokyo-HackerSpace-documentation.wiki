@@ -15,7 +15,7 @@ Here is our collection of tools documentation. We have tried to keep it organize
 # Other Machines
 * [Shapeoko CNC](Shapeoko_CNC)
 * [3D Scanner: Matter & Form](3D_Scanner_MF_v1)
-* [Sewing Machine Seiko TF-6B](Seiko_TF-6B)
+* [Sewing Machine Seiko TF-6B](Seiko-TF-6B)
 * [Welder](Welder)
 * [Chop-Saw](Chop-Saw)
 * [Grinder](Grinder)
