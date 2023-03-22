@@ -10,20 +10,16 @@ It is not always obvious which materials will work - for example: Polycarbonate/
 
 == NEVER CUT THESE MATERIALS  ==
 
-| ------------- | ------------- |
 | First Header  | Second Header |
 | ------------- | ------------- |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 
 
-
-
-
-
 '''WARNING''': Because many plastics are dangerous to cut, it is important to know what kind you are planning to use. Make has a How-To for identifying unknown plastics with [http://blog.makezine.com/archive/2011/09/identifying-unknown-plastics.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+makezineonline+%28MAKE%29&utm_content=Google+Reader a simple process]. 
+
+| Material | DANGER! | Cause/Consequence |
 |-|-|-|
-^ Material ^ DANGER! ^ Cause/Consequence ^
 | PVC (Poly Vinyl Chloride)/vinyl/pleather/artificial leather | Emits chlorine gas when cut! | Don't ever cut this material as it will ruin the optics, cause the metal of the machine to corrode, and ruin the motion control system. |
 | Thick ( >1mm ) Polycarbonate/Lexan | Cuts very poorly, discolors, catches fire| Polycarbonate is often found as flat, sheet material. The window of the laser cutter is made of Polycarbonate because ''polycarbonate strongly absorbs infrared radiation!'' This is the frequency of light the laser cutter uses to cut materials, so it is very ineffective at cutting polycarbonate. Polycarbonate is a poor choice for laser cutting. |
 | ABS | Melts / Cyanide | ABS does not cut well in a laser cutter. It tends to melt rather than vaporize, and has a higher chance of catching on fire and leaving behind melted gooey deposits on the vector cutting grid. It also does not engrave well (again, tends to melt).  Also, cutting ABS plastic emits hydrogen cyanide, which is unsafe at any concentration.|
