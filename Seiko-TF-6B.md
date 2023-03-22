@@ -1,7 +1,6 @@
+![Seiko TF-6 on table with motor](https://github.com/TokyoHackerspace/Tokyo-HackerSpace-documentation/blob/20e875e3db2537595b6a62188d11c1acecde7113/Tools/Sewing%20Machine/i-img600x450-1677036239iwcnjq343764.jpg)
 
-This machine can sew leather, vinyl, rubber and other heavy materials
-
-This machine can sew heavy materials such as leather and rubber. It is used in industrial situations to manufacture shoes, sports equipment and other high stressed materials. It is older, and needs TLC to opperate properly. Please pay attention to the operations manual carefully. 
+This machine can sew heavy materials such as leather. It is used in industrial situations to manufacture shoes, sports equipment and other high stressed materials. It is older, and needs TLC to operate properly. Please pay attention to the operations manual carefully. 
 
 # Manufacturing information
 * Seiko Sewing Machine Co, LTD 2-13-6 Sakaecho, Funabashi-sh Chiba Japan 273-0018 Tel: 047-420-3560 Fax: 047-420-3560 
@@ -9,9 +8,9 @@ This machine can sew heavy materials such as leather and rubber. It is used in i
 * http://www.seiko-sewing.co.jp/english/a3.html 
 
 # Manuals
-* [Operators Manual](Tools/Sewing Machine/Seiko_TETF-6-6B_Instruction_Manual.pdf)
-* [Pamphlet](Tools/Sewing Machine/Seiko_TETF_pamphlet.pdf)
-* [Brochure](Tools/Sewing Machine/TETFSeriesBrochure.983133422.pdf)
+* [Operators Manual](https://github.com/TokyoHackerspace/Tokyo-HackerSpace-documentation/blob/a36c871700f989801a624cbd9ed7daf330178c6d/Tools/Sewing%20Machine/Seiko_TETF-6-6B_Instruction_Manual.pdf)
+* [Pamphlet](https://github.com/TokyoHackerspace/Tokyo-HackerSpace-documentation/blob/a36c871700f989801a624cbd9ed7daf330178c6d/Tools/Sewing%20Machine/Seiko_TETF_pamphlet.pdf)
+* [Brochure](https://github.com/TokyoHackerspace/Tokyo-HackerSpace-documentation/blob/a36c871700f989801a624cbd9ed7daf330178c6d/Tools/Sewing%20Machine/TETFSeriesBrochure.pdf)
 
 
 
