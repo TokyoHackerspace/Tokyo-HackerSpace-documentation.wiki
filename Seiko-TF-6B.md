@@ -12,4 +12,4 @@ This machine can sew heavy materials such as leather and rubber. It is used in i
 
 
 # Repair Parts
-[mishin7](https://www.mishin7.com/SHOP/56481/list.html)
+* [mishin7](https://www.mishin7.com/SHOP/56481/list.html)
