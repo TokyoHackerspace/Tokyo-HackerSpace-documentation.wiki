@@ -21,6 +21,9 @@ Or, Follow this street until the 3rd LEFT. Turn here. At the next cross street, 
 ==Join==
 Tokyo Hackerspace is the only Tokyo based workspace that is not for profit with an open membership. The only requirements to become a member of Tokyo Hackerspace are that you are 18 years of age or older, and that you have come to our open meetings 2-3 times to get to know us, and so that we can get to know you.
 
+===Bylaws===
+Here is our [[https://docs.google.com/document/d/1LCwXmutekdiuBE51hjATjo25Dk9w8-ueq2wImzSNJqE/edit?usp=sharing|bylaws document]].
+
 ===Membership Tiers===
 Full Membership ¥5000/month gives you full access to the hackerspace 24hrs a day, though we ask you to work quietly past 8pm. Full access to all the tools that are on the premises, and discounts on classes and events that are held at the hackerspace.
 
