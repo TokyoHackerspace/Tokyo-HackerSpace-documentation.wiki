@@ -11,7 +11,7 @@ It is not always obvious which materials will work - for example: Polycarbonate/
 == NEVER CUT THESE MATERIALS  ==
 
 '''WARNING''': Because many plastics are dangerous to cut, it is important to know what kind you are planning to use. Make has a How-To for identifying unknown plastics with [http://blog.makezine.com/archive/2011/09/identifying-unknown-plastics.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+makezineonline+%28MAKE%29&utm_content=Google+Reader a simple process]. 
-
+---
 ^ Material ^ DANGER! ^ Cause/Consequence ^
 | PVC (Poly Vinyl Chloride)/vinyl/pleather/artificial leather | Emits chlorine gas when cut! | Don't ever cut this material as it will ruin the optics, cause the metal of the machine to corrode, and ruin the motion control system. |
 | Thick ( >1mm ) Polycarbonate/Lexan | Cuts very poorly, discolors, catches fire| Polycarbonate is often found as flat, sheet material. The window of the laser cutter is made of Polycarbonate because ''polycarbonate strongly absorbs infrared radiation!'' This is the frequency of light the laser cutter uses to cut materials, so it is very ineffective at cutting polycarbonate. Polycarbonate is a poor choice for laser cutting. |
@@ -23,7 +23,7 @@ It is not always obvious which materials will work - for example: Polycarbonate/
 | Fiberglass | Emits fumes | It's a mix of two materials that cant' be cut. Glass (etch, no cut) and epoxy resin (fumes)|
 | Coated Carbon Fiber | Emits noxious fumes | A mix of two materials. Thin carbon fiber mat can be cut, with some fraying - but not when coated. |
 | Any foodstuff ( such as meat, seaweed 'nori' sheets, bread, tortillas... ) | The laser is not designed to cut food, and people cut things that create poisonous/noxious substances such as wood smoke and acrylic smoke. | If you want to cut foodstuffs, consider sponsoring a food-only laser cutter for the space that is kept as clean as a commercial kitchen would require. |
-
+---
 == Safe Materials  ==
 
 The laser can cut or etch. The materials that the laser can cut materials like wood, paper, cork, and some kinds of plastics. Etching can be done on almost anything, wood, cardboard, aluminum, stainless steel, plastic, marble, stone, tile, and glass. 
