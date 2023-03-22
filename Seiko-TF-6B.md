@@ -9,9 +9,10 @@ This machine can sew heavy materials such as leather and rubber. It is used in i
 * http://www.seiko-sewing.co.jp/english/a3.html 
 
 # Manuals
-* [Operators Manual](Tools/Sewing Machine/Seiko TE TF-6, -6B Instruction Manual.pdf)
-* [Pamphlet](Tools/Sewing Machine/Seiko TE TF pamphlet.pdf)
-* [Brochure](Tools/Sewing Machine/TeTfSeriesBrochure.983133422.pdf)
+* [Operators Manual](Tools/Sewing Machine/Seiko_TETF-6-6B_Instruction_Manual.pdf)
+* [Pamphlet](Tools/Sewing Machine/Seiko_TETF_pamphlet.pdf)
+* [Brochure](Tools/Sewing Machine/TETFSeriesBrochure.983133422.pdf)
+
 
 
 # Repair Parts
