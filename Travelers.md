@@ -127,6 +127,13 @@ http://www.reddit.com/r/japan/comments/bvxaw/rjapan_information_hub/
 
 Also: try the yakiniku and yakitori. Unless you're vegetarian.
 
+# Yokohama
+* The [Zou-no-hana Terrace](http://www.zounohana.com/cafe/) is an art-centric cafe space near the Red Brick Warehouse.
+* The [Kitahara Museum of Tin Toys](http://www.toysclub.co.jp/) is a great way to relive your childhood.
+
+# Cycling tour
+Cycling for site seeing and travel around Japan has it's [own page](Cycling-Japan)
+
 # Helpful Travel Apps
 
 
