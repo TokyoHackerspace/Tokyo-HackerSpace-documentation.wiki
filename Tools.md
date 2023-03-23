@@ -1,7 +1,7 @@
 Here is our collection of tools documentation. We have tried to keep it organized.
 
 # Laser Cutters
-* [Cuttable Materials](Cuttable_Materials)
+* [Cuttable Materials](Cuttable-Materials)
 * [Inkscape for laser cutters](Inkscape_laser_cutters)
 * [K40 Laser Cutter](K40_Laser_Cutter)
 * [Epilog Laser Cutter Mod](Epilog-Laser-Cutter)
