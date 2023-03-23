@@ -1,0 +1,54 @@
+From time to time, THS members get interviewed about the space, or visitors write articles. If you know of any news featuring THS, please send is the info to add to the list.
+
+== October 2013 ==
+Visitors from Europe interviewed us for [http://translate.google.com/translate?hl=en&sl=auto&tl=en&u=http%3A%2F%2Fwww.spiegel.de%2Fnetzwelt%2Fweb%2Ftokyo-hacker-space-in-roppongi-krisenhilfe-mit-leds-a-926919.html SPIEGLE]
+
+== June 2013 ==
+2013/06/24 Featured space of the day on Adafruit's [http://www.adafruit.com/blog/2013/06/24/hackerspace-spotlight-tokyo-hackerspace-tkohackerspace/ Hackerspace Spotlight]
+
+== December 2012 ==
+2012/12/26 MRE's picture and Arduino Night featured in part of NHK Publishing's Japanese edition of [http://pr.nhk-book.co.jp/makers/archives/1361 "Makers."]
+
+2012/12/05 Maker Faire Tokyo 2012 mentions us [http://makezine.jp/blog/2012/12/05/maker_faire_tokyo_2012_1.html here]
+
+== September 2012 ==
+2012/9/10 THS named as a tech place to visit at [http://www.gooverseas.com/5-places-visit-tech-savvy go overseas]
+
+== July 2012 ==
+THS Geiger Counters are mentioned in a study at [http://blog.p2pfoundation.net/open-source-digital-geiger-counters-in-the-tokyo-hackerspace/2012/07/26 P2P Foundation]. The study coins the amusing "Safecats project."
+
+== May 2012 ==
+2012/5/1 Usmar's project covered on [http://hackaday.com/2012/05/01/arduino-basic-interpreter-using-lcd-keyboard-and-sd/ hackaday]
+
+== December 2011 ==
+2011/12/10 Ian visits Akihabara after MTM07, reports to [http://hackaday.com/2011/12/10/ian-shops-akihabara/ hackaday]
+
+== November 2011 ==
+2011/11/1 Akiba doing DMX at [http://hackaday.com/2011/11/01/looking-toward-christmas-decor-by-learning-about-dmx/ hackaday]
+
+== October 2011 ==
+2011/08/06 John Baichtal's book [http://www.amazon.com/Hack-This-Incredible-Hackerspace-Projects-ebook/dp/B00602MH08/ref=sr_1_1?ie=UTF8&qid=1391094187&sr=8-1&keywords=Hack+This "Hack This! 24 Incredible hackerspace projects from the DIY movement"] is published. The book features hackerspaces from around the world, their major projects, and demonstrates several different hacks. THS is a featured space.
+
+== August 2011 ==
+2011/08/09 Safecast Geiger counter update on [http://makezine.com/2011/08/09/tokyo-hackerspaces-geiger-counter-project-continues-to-evolve/ MAKE blog]
+
+== May 2011 ==
+2011/05/20 "Tokyo Hacker Space gets the data" on [http://www.majiroxnews.com/2011/05/20/tokyo-hacker-space-gets-the-data/ Majirox News] details the first three months of Safecast/THS cooperation and activities not long after the quake.
+
+== April 2011 ==
+2011/4/7 Journalist [http://ja.wikipedia.org/wiki/%E8%BE%9B%E9%85%B8%E3%81%AA%E3%82%81%E5%AD%90 Shinsan Nameko]  interviews Lauren for [http://www.premiumcyzo.com/modules/member/2011/04/post_2249/ Cyzo Magazine].
+
+== March 2011 ==
+2011/3/29 THS interviewed in Make Magazine's [http://blog.makezine.com/2011/03/29/hackerspace-happenings-make-interviews-tokyos-akiba/ Hackerspace Happenings].
+
+2011/3/23 Geiger counters at [http://hackaday.com/2011/03/23/geiger-counter-ad-conversion-for-radiation-level-crowdsourcing/ hackaday]
+
+2011/3/16 THS at [http://hackaday.com/2011/03/16/tokyo-hackerspace-helping-disaster-victims/ hackaday] with Kimono lanterns
+
+== December 2010 ==
+2010/12/29 Akiba shows wireless at [http://hackaday.com/2010/12/29/bringing-the-shark-to-the-bee/ hackaday]
+
+== September 2010 ==
+2010/09/26 Akihabara tour again on [http://www.engadget.com/2010/09/26/tokyo-hackerspace-gives-you-the-insiders-guide-to-akihabara-in/ Engadget]
+
+2010/09/25 Akihabara tour at [http://hackaday.com/2010/09/25/tokyo-hackerspace-akihabara-station-video-tour/ hackaday]
