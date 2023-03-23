@@ -110,3 +110,6 @@ From time to time, Tokyo HackerSpace shows movies and documentaries that may be 
 * Micro Men - docu-drama about the BBC1, Acorn computer, and Sinclair
 * BBC Electric Dreams - 3 part series where a British family home is time warped from 1970s to 90s, exploring tech and gadgets of the time
 * Pirates of Silicon Valley - History of Apple and Microsoft.
+
+# Dreaming of (Tokyo Hacker)Space
+Back in the early days, before we had our first space, one of our group online discussions drifted towards "what would your ideal hackerspace have?" I decided to preserve the content of this conversation on [it's own page](Dreaming-of-Space)
