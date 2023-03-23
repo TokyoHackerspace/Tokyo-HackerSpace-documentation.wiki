@@ -1,3 +1,33 @@
+# Monotaro by topic
+[Monotaro](http://www.monotaro.com) is a great online hardware store. It could be compared to [McMaster-Carr](http://www.mcmaster.com), but less easy to navigate (McMaster is almost entirely picture card driven. It is teh awesomes).
+
+Here are some select items, relevant to Tokyo HackerSpace and members, broken into categories which this author thinks are useful.
+Some of these are downright hints to our members to buy and donate them to the space. ;)
+
+
+## Milling Machine related
+* our [PROXXON Mini Mill](http://www.monotaro.com/g/01074096/?t.q=PROXXON)
+* [End mill bits](http://www.monotaro.com/s/c-69538/)
+* [End mill bit tray](http://www.monotaro.com/g/00243733/)
+* [Mill clamp kit](http://www.monotaro.com/g/00247053/)
+* [Vise selection](http://www.monotaro.com/s/?c=&q=%83%7E%83j%83o%83C%83X&swc=0)
+
+## Cutting Machine (table jig saw)
+* our [jig saw](http://www.monotaro.com/g/00124419/?t.q=%8E%85%8B%98)
+
+## Welder
+* [Replacement flux core welding wire](http://www.monotaro.com/g/00177011/)
+* [Basic welding gloves](http://www.monotaro.com/g/00404500)
+* [Safety glasses and Goggles](http://www.monotaro.com/s/c-18734)
+* [Auto-darkening welding helmet](http://www.monotaro.com/g/00490979)
+* [Helmet with flip up view window](http://www.monotaro.com/g/00317750)
+* [Replacement helmet head straps](http://www.monotaro.com/g/00181614)
+* [Our welder, in case you are wondering](https://www.monotaro.com/g/00176996)
+
+## Machine making
+* [Aluminum Railing](http://www.monotaro.com/s/c-117782/)
+* [Aluminum Frame materials](http://www.monotaro.com/s/c-85394/)
+
 # Metals and Extrusion
 Building a machine?
 Need steel for a welding course, table or project?
