@@ -1,6 +1,17 @@
 # Our Community
 ## History
+Tokyo HackerSpace was founded around May 23rd, 2009.
+Mitch Altman had come to Japan to give a speak about starting hackerspaces at a Tokyo Barcamp. During his speech, Chris Shannon registered the tokyohackerspace.com domain. The Majority of co-founders then joined our first forum (google groups) between the 23rd and 29th. 
 
+Our first meeting was June 9th, 2009. Initially we were meeting in various bars and venues around Tokyo.
+
+Our first class, "WTF is a resistor?? : an introduction to electronics" was held July 27th, 2009.
+
+We moved into our first location August 20th.
+
+Our first members social / BBQ party was August 25th.
+
+Our first Open house ("DITLO: Day in the life of THS") was September 6th.
 
 ## visit
 ### Location
