@@ -61,3 +61,23 @@ Generally, members are responsible for their own safety. It is assumed that you 
 * Moving and [[https://xn--lorxvx4c69n.com/en/#area|Bulky trash by the truck-load!]]
 * [[https://world-eco.earth/?gclid=Cj0KCQjwj7CZBhDHARIsAPPWv3cmsHIoYWat2HLEuEI7uVdRoIJUdUfDOjf7YjSCOZgwgURo7--b0SoaAgGJEALw_wcB|World Eco]] : Large volume disposal service (including business closing, etc)
 * [[http://ecowan.jp/?https://www.handycleanup.com/&gclid=Cj0KCQjwj7CZBhDHARIsAPPWv3c4NL9wnk71RqAOkVN6YriwI6_dNuJddHVElS_2EbKo0es_5wnuMugaAru2EALw_wcB|Eco Bowl]] : Another large volume disposal service. Website is particularly bad... ALL text as graphics. totally non-translatable.
+
+==Class and Event Requests==
+Want to learn something? Think someone in THS can teach you? Can you teach something? What are you an expert at?
+Anyone can teach a class or host an event at THS. You don't have to be a member. Please speak with Emery about how to prepare an event.
+
+Here are some class requests we have had in the past.
+
+* How to read Windows admin logs
+* Why root your Android phone?
+* Productivity: Pomodoro, GTD, what works for you?
+*  Getting funky with the Linux File System - pushing data from 'here' to 'there'
+* C for not absolute beginners
+* Wifi in a nutshell
+* What would I do without Visual Basic?! Writing desktop apps that don't suck
+* Java: From "no thank you I am not thirsty." to "oh snap! When I click this thing, stuff happens."
+* How not to get a job. The ins and outs of starting your own business
+* How to play at least ONE song on guitar
+* Let's play master and servant. How to code a simple client/server application
+* Basic introduction to Linux CLI
+* Android do my bidding. Set up the IDE and code environment, and get a simple hello world Android app up and running.
