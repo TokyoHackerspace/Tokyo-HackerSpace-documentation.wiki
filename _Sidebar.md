@@ -19,3 +19,4 @@
 * [Electronics](Shopping#electronics)
 # [Tips for Travelers](Travelers)
 * [Akihabara tours](Travelers#akihabara-tours)
+* [Cycling Japan](Cycling-Japan)
