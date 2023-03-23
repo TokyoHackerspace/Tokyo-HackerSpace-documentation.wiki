@@ -121,3 +121,9 @@ Back in the early days, before we had our first space, one of our group online d
 THS and members were involved in a lot of activities and projects immediately following the event. Activities ranged from volunteering, collecting donations, organizing delivery drivers, building support projects and long-term brainstorming and solutions.
 I have collected resources and summarized some of the topics in [it's own page](2011-Tohoku-Earthquake-and-Tsunami)
 
+# Hackers on a Train: BAM! It's Sibera
+We never managed to prepare and go on this trip. See the above 2011 Earthquake which really shifted our focus.
+The idea here was to travel from Hokkaido to eastern Europe over the BAM and Trans-Siberian railways, stopping at various points of interest along the way, such as the deepest inland lake on the planet, touring Baikonur cosmodrome, etc.
+If anyone want's to reignite that rocket, [here](Hackers-on-a-Train-Siberia) is what we've got.
+ 
+
