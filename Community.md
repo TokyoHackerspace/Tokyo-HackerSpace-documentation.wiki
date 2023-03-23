@@ -116,3 +116,8 @@ From time to time, Tokyo HackerSpace shows movies and documentaries that may be 
 
 # Dreaming of (Tokyo Hacker)Space
 Back in the early days, before we had our first space, one of our group online discussions drifted towards "what would your ideal hackerspace have?" I decided to preserve the content of this conversation on [it's own page](Dreaming-of-Space)
+
+# 2011 Tohoku Earthquake and Tsunami
+THS and members were involved in a lot of activities and projects immediately following the event. Activities ranged from volunteering, collecting donations, organizing delivery drivers, building support projects and long-term brainstorming and solutions.
+I have collected resources and summarized some of the topics in [it's own page](2011-Tohoku-Earthquake-and-Tsunami)
+
