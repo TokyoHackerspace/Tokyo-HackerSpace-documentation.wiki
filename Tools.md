@@ -4,7 +4,7 @@ Here is our collection of tools documentation. We have tried to keep it organize
 * [Cuttable Materials](Cuttable_Materials)
 * [Inkscape for laser cutters](Inkscape_laser_cutters)
 * [K40 Laser Cutter](K40_Laser_Cutter)
-* [Epilog Laser Cutter Mod](Epilog_Laser_Cutter)
+* [Epilog Laser Cutter Mod](Epilog-Laser-Cutter)
 * [Amano VF-5HN smoke-eater](Amano_VF-5HN)
 
 # 3D Printers
