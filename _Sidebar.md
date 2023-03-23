@@ -9,6 +9,8 @@
 * [Robotics](Classes#user-content-robotics)
 * [3D Printing](Classes#user-content-3d-printing--scanning)
 * [Laser Cutting](Classes#user-content-laser-cutting)
+# [Projects](Projects)
+* [Kit Vending Machine](Kit-Vending-Machine)
 # [Tools & Equipment](Tools)
 * [Laser Cutters](Tools#laser-cutters)
 * [3D Printers](Tools#3d-printers)
