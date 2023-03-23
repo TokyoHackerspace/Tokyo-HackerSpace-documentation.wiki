@@ -22,13 +22,14 @@ The main advantages this machine has over the K40 (once complete) are that it is
 * Mirrors cleaned up well
 * Waffle and Z stage in good condition
 
-## Work done so far:
+## Rebuild
+### Work done so far:
 * Full cleaning
 * X and Y axis cleaned and free.. still needs lubricant.. possible bearing replacements
 * X axis motor mount redesigned and 3D printed, now mounted a NEMA stepper motor
 * Y axis motor removed, plate added, now mounted a NEMA stepper motor
 
-## To Do:
+### To Do:
 * Obtain a new controller board
 * design mounts for End stop switches
 * Power supply for new controller
