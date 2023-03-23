@@ -4,11 +4,11 @@ There are a wide range of materials that the [[laser_cutter_resources|Laser Cutt
 
 It is not always obvious which materials will work - for example: Polycarbonate/Lexan produces flames and lethal chlorine gas which will rapidly corrode this machine into uselessness '''and''' which is extremely hazardous to the health of people nearby.  Yet Acrylic - which looks, smells, feels and tastes just like Lexan - cuts smoothly and cleanly and is one of the best materials to use with the laser!  So check and double-check what you're cutting.
 
-== Where to Find Materials  ==
+## Where to Find Materials
 
 [[Laser Cutter Supplies|Where to find materials to feed the laser.]]
 
-== NEVER CUT THESE MATERIALS  ==
+## NEVER CUT THESE MATERIALS
 
 '''WARNING''': Because many plastics are dangerous to cut, it is important to know what kind you are planning to use. Make has a How-To for identifying unknown plastics with [http://blog.makezine.com/archive/2011/09/identifying-unknown-plastics.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+makezineonline+%28MAKE%29&utm_content=Google+Reader a simple process]. 
 
@@ -26,14 +26,15 @@ It is not always obvious which materials will work - for example: Polycarbonate/
 | Any foodstuff ( such as meat, seaweed 'nori' sheets, bread, tortillas... ) | The laser is not designed to cut food, and people cut things that create poisonous/noxious substances such as wood smoke and acrylic smoke. | If you want to cut foodstuffs, consider sponsoring a food-only laser cutter for the space that is kept as clean as a commercial kitchen would require. |
 |-|-|-|
 
-== Safe Materials  ==
+## Safe Materials
 
 The laser can cut or etch. The materials that the laser can cut materials like wood, paper, cork, and some kinds of plastics. Etching can be done on almost anything, wood, cardboard, aluminum, stainless steel, plastic, marble, stone, tile, and glass. 
 
-=== Cutting  ===
+### Cutting
 
 
-^ Material ^ Max thickness ^ Notes ^ WARNINGS ^
+| Material | Max thickness | Notes | WARNINGS |
+|-|-|-|-|
 | Many woods | 1/4" | Avoid oily/resinous woods | Be very careful about cutting oily woods, or very resinous woods as they also may catch fire. |
 | Plywood/Composite woods | 1/4" | These contain glue, and may not laser cut as well as solid wood. | 
 | MDF/Engineered woods | 1/4" | These are okay to use but may experience a higher amount of charring when cut. |
@@ -59,14 +60,15 @@ The laser can cut or etch. The materials that the laser can cut materials like w
 | Carbon fiber mats/weave<br>that has '''not''' had epoxy applied | | Can be cut, very slowly. | You must not cut carbon fiber that has been coated!! |-
 | Coroplast ('corrugated plastic')| 1/4"| Difficult because of the vertical strips.  Three passes at 80% power, 7% speed, and it will be slightly connected still at the bottom from the vertical strips.||
 
-=== Etching  ===
+### Etching
 
 All the above "cuttable" materials can be etched, in some cases very deeply. 
 
 In addition, you can etch: 
 
 
-^ Material ^ Notes ^ WARNINGS! ^
+| Material | Notes | WARNINGS! |
+|-|-|-|
 | Glass | Green seems to work best...looks sandblasted. | Only FLAT GLASS can be engraved in our cutter. No round or cylindrical items. |
 | Ceramic tile | | |
 | Anodized aluminum | Vaporizes the anodization away. | |
