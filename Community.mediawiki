@@ -62,7 +62,7 @@ Generally, members are responsible for their own safety. It is assumed that you 
 * [[https://world-eco.earth/?gclid=Cj0KCQjwj7CZBhDHARIsAPPWv3cmsHIoYWat2HLEuEI7uVdRoIJUdUfDOjf7YjSCOZgwgURo7--b0SoaAgGJEALw_wcB|World Eco]] : Large volume disposal service (including business closing, etc)
 * [[http://ecowan.jp/?https://www.handycleanup.com/&gclid=Cj0KCQjwj7CZBhDHARIsAPPWv3c4NL9wnk71RqAOkVN6YriwI6_dNuJddHVElS_2EbKo0es_5wnuMugaAru2EALw_wcB|Eco Bowl]] : Another large volume disposal service. Website is particularly bad... ALL text as graphics. totally non-translatable.
 
-==Class and Event Requests==
+=Class and Event Requests=
 Want to learn something? Think someone in THS can teach you? Can you teach something? What are you an expert at?
 Anyone can teach a class or host an event at THS. You don't have to be a member. Please speak with Emery about how to prepare an event.
 
@@ -81,3 +81,32 @@ Here are some class requests we have had in the past.
 * Let's play master and servant. How to code a simple client/server application
 * Basic introduction to Linux CLI
 * Android do my bidding. Set up the IDE and code environment, and get a simple hello world Android app up and running.
+
+=Movie Screenings=
+From time to time, Tokyo HackerSpace shows movies and documentaries that may be relevant to the hacker culture, activism, and life in Japan.
+
+==What we have screened==
+
+* The Cove
+* Rally to Restore Humanity
+* Hackers
+* Hackers 2: The take-down of Kevin Mitnik
+
+==List of potential screenings==
+
+* Tank on the Moon - The story of the Russian moon rovers named Lunokhod
+
+* DEFCON The Documentary
+* BBC Horizon: Whats killing our bees
+* Bsky: MOOG. The man behind the Synthesizer
+* ABC: What the Future Sounded Like - history of electronic music
+* The Ascent of Money - 6 part series documenting the history of currency
+* BBC: Precision. The Measure of all things -  3 part series
+* The Secret Life of: Rubbish - 2 part series about trash, how we deal with it, and what recycling actually means
+* The Secret life of: The Sun
+* BBS. The Documentary - 8 part series about the very first BBSs through to the dawn of the internet
+* Chasing Ice - science photographer's struggle to capture glacial change as evidence of global warming
+* The world according to Monsanto
+* Micro Men - docu-drama about the BBC1, Acorn computer, and Sinclair
+* BBC Electric Dreams - 3 part series where a British family home is time warped from 1970s to 90s, exploring tech and gadgets of the time
+* Pirates of Silicon Valley - History of Apple and Microsoft.
