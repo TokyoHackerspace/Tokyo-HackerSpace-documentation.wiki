@@ -6,6 +6,11 @@ The following are links to class notes, github repositories, slideshows and vide
 
 This was reworked into a [version 2](https://github.com/TokyoHackerspace/Tokyo-HackerSpace-documentation/blob/main/Classes/Electronics/E101_V2_manual_0.pdf)
 
+### EL Wire
+* [Wikipedia: EL-wire](https://en.wikipedia.org/wiki/El_wire)
+* [Where to get EL Wire materials](http://goo.gl/maps/axScR)
+* [NeonString's Soldering Guide](http://www.neonstring.com/index.php?tasket=solder)
+
 ## Arduino
 * [Intro to Electronics & Programming with Arduino](https://docs.google.com/presentation/d/1AGUaBcAj-6XXUrf8t6lYVNnyHa97luTFkseNnyc_TqQ/edit?usp=sharing)
 
