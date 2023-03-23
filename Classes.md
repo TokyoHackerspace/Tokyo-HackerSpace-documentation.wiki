@@ -19,7 +19,7 @@ The [THS Robotics Course](https://github.com/DIYsciBorg/ths-robotics-course) con
 # Programming
 
 # OS & Networks
-* [Introduction to the Command line](Intro to the Command Line)
+* [Introduction to the Command line](Intro-Command-Line)
 # 3D Printing & Scanning
 
 # CNC
