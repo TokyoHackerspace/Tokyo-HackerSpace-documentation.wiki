@@ -3,6 +3,7 @@
 * [Join](Community#user-content-join)
 * [Support](Community#user-content-support)
 * [2011 Tohoku Quake](2011-Tohoku-Earthquake-and-Tsunami)
+* [In the News](THS-in-the-News)
 # [Classes & Events](Classes)
 * [Electronics](Classes#user-content-electronics)
 * [Arduino](Classes#user-content-arduino)
