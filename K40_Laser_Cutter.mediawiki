@@ -1,0 +1,85 @@
+=K40 Laser Cutter=
+
+==Physical Setup==
+
+* The laser cutter work surface is a max of 200 x 300 mm
+* Cooling: Be certain the water is flowing through the laser to the blue water tank below the cutter.
+* Venting: Be sure the vent fan is blowing air out of the large hose.
+
+
+
+==Manuals and Instructions==
+
+We have modified our laser cutter so that it can take Gcode.  You can use any Gcode interpreter that you would like, however we have decided to focus on using Laserweb.  We currently have a [https://www.youtube.com/watch?v=Pw613KWiMQQ Youtube video] to help get people started with laser web. 
+
+
+=Materials=
+You can buy acrylic of all types and have it delivered from this company: http://www.hazaiya.co.jp/
+
+Specialty materials such as marble, pearl and glitter acrylic:
+http://www.amy.hi-ho.ne.jp/m-ono/
+
+We might also be able to get scrap acryl for free from Happy Printers in Harajuku. http://happyprinters.jp
+
+=Possible Hacks=
+http://www.cnczone.com/forums/general-laser-engraving-cutting-machine-discussion/138554-cheap-laser-cutter-modifications.html
+
+One hack we desperately need to do is to either remove the original bed, or move the bed height knob to somewhere else. It effectively cuts off 4CM of cutting space on the bed. Also, the screw in the knob must be a factory hack, as it is OBVIOUSLY the wrong screw. With the honeycomb in, you cant even turn the knob a full turn! WTF?! 
+
+So, short term hack: Fix the botch screw job
+Long term hack: MOVE the knob physically, or rip the bed out entirely.
+
+
+
+= Hardware Documentation =
+Started documenting and reverse engineering the current board. Datasheet can be found here: http://www.3wcad.com/ Our board is the one at the very top (6C6879-LASER-M2) and datasheet is here: http://www.3wcad.com/download/M2%E4%B8%BB%E6%9D%BF%E7%A1%AC%E4%BB%B6%E6%89%8B%E5%86%8C.rar (In Chinese)
+
+Things done: Although pinouts for most connectors are there at page 2, pinout for the flat ribbon cable is nowhere to be found. It basically combines X stepper and XY limit switch headers into one. 5V pin was tricky as it has a diode in between the 5V rail and the pin. Found the pinout and documented it. Now trying to find the cable type (Probably an FFC cable with 12 pins and 1.5 mm pitch, cable marking "awm 80c 60v 20624 vw-1", only 9 pins are used).
+
+Here are the connector pinouts:
+
+== X-Motor-A ==
+Pin 1 is the leftmost pin.
+# NC
+# NC 
+# 5V (through diode M7)
+# Y-L (active low)
+# X-L (active low)
+# GND
+# GND
+# NC
+# X-B2
+# X-B1
+# X-A2
+# X-A1
+
+== X-Motor-B ==
+Pin 1 is the rightmost pin.
+# X-B2
+# X-B1
+# X-A2
+# X-A1
+
+== Y-Motor ==
+Pin 1 is the rightmost pin.
+# Y-B2
+# Y-B1
+# Y-A2
+# Y-A1
+
+== XY-Limit ==
+Pin 1 is the top pin.
+# 5V
+# GND
+# X-L (active low)
+# Y-L (active low)
+# GND
+
+== Power ==
+Pin 1 is the leftmost pin.
+# GND
+# LO (laser output, active low)
+# 5V
+# 5V
+# 24V-30V
+# GND
