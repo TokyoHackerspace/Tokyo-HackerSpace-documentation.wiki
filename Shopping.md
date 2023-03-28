@@ -94,4 +94,6 @@ RS carries a good chunk of the POWERS small mechanical inventory:
 ## Online only
 * [Aitendo](https://www.aitendo.com/)
 * [Switch-Science](https://www.switch-science.com/)
-* [RT Robotics](https://www.rt-shop.jp/)
+
+# Robotics
+* [RT Robotics](https://www.rt-shop.jp/) (online only)
