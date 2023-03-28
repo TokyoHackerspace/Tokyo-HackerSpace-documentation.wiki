@@ -99,4 +99,6 @@ RS carries a good chunk of the POWERS small mechanical inventory:
 * [RT Robotics](https://www.rt-shop.jp/) (online only)
 * [Kondo Robotics](https://kondo-robot.com/)
 * [Kondo Robotics webstore](https://kondo-robot.com/robospot/html/)
+* [Robot Shop Technologia](https://www.technologia.co.jp/) Online and in Akihabara
+
 
