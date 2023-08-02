@@ -67,14 +67,14 @@ Generally, members are responsible for their own safety. It is assumed that you 
 * For all machinery, if you have not used it before, ask for training first. When in doubt, ASK FOR HELP!
  
 ## Disposal of Refuse
-* The neighborhood has a [[https://sodai.tokyokankyo.or.jp/Sodai/V2ItemCarry/13119/1/|bulk waste carry in center]] (half the price of normal pickup, but limited to 10 items per trip).
-* Bulky waste can also be put out after [[https://sodai.tokyokankyo.or.jp/Sodai/V2Main/13119/1|filling out a sodai gomi application]]
-* Here is the [[https://www.city.itabashi.tokyo.jp/_res/projects/default_project/_page_/001/001/857/attach_69860_6.pdf|Disposal Guide]] for curbside disposal.
+* The neighborhood has a [bulk waste carry in center](https://sodai.tokyokankyo.or.jp/Sodai/V2ItemCarry/13119/1/) (half the price of normal pickup, but limited to 10 items per trip).
+* Bulky waste can also be put out after [filling out a sodai gomi application](https://sodai.tokyokankyo.or.jp/Sodai/V2Main/13119/1)
+* Here is the [Disposal Guide](https://www.city.itabashi.tokyo.jp/_res/projects/default_project/_page_/001/001/857/attach_69860_6.pdf) for curbside disposal.
 * Our drop of point : At the bottom of the stairs, turn right. At the next bridge, on the right corner is the drop off point.
 * the drop off schedule is posted above the office doorway. in particular, Tuesday night, burnable garbage may be dropped off for Wednesday morning pickup.
-* Moving and [[https://xn--lorxvx4c69n.com/en/#area|Bulky trash by the truck-load!]]
-* [[https://world-eco.earth/?gclid=Cj0KCQjwj7CZBhDHARIsAPPWv3cmsHIoYWat2HLEuEI7uVdRoIJUdUfDOjf7YjSCOZgwgURo7--b0SoaAgGJEALw_wcB|World Eco]] : Large volume disposal service (including business closing, etc)
-* [[http://ecowan.jp/?https://www.handycleanup.com/&gclid=Cj0KCQjwj7CZBhDHARIsAPPWv3c4NL9wnk71RqAOkVN6YriwI6_dNuJddHVElS_2EbKo0es_5wnuMugaAru2EALw_wcB|Eco Bowl]] : Another large volume disposal service. Website is particularly bad... ALL text as graphics. totally non-translatable.
+* Moving and [Bulky trash by the truck-load!](https://xn--lorxvx4c69n.com/en/#area)
+* [World Eco](https://world-eco.earth/?gclid=Cj0KCQjwj7CZBhDHARIsAPPWv3cmsHIoYWat2HLEuEI7uVdRoIJUdUfDOjf7YjSCOZgwgURo7--b0SoaAgGJEALw_wcB) : Large volume disposal service (including business closing, etc)
+* [Eco Bowl](https://www.handycleanup.com/&gclid=Cj0KCQjwj7CZBhDHARIsAPPWv3c4NL9wnk71RqAOkVN6YriwI6_dNuJddHVElS_2EbKo0es_5wnuMugaAru2EALw_wcB) : Another large volume disposal service. Website is particularly bad... ALL text as graphics. totally non-translatable.
 
 # Class and Event Requests
 Want to learn something? Think someone in THS can teach you? Can you teach something? What are you an expert at?
