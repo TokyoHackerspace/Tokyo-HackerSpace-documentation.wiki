@@ -81,6 +81,9 @@ RS carries a good chunk of the POWERS small mechanical inventory:
 # Jewelry making
 [Seaforce](https://en.seaforce.co.jp/) sells a variety of jewelry and crafting tools including ultrasonic cleaners and laser cutters.
 
+# Sewing
+* Nippori Fabric Town has a whole street of fabric and crafts shops
+
 # Tools
 * [Monotaro](http://www.monotaro.com/)
 * [Super viva Home](https://www.vivahome.co.jp/)
