@@ -16,4 +16,5 @@ This machine can sew heavy materials such as leather. It is used in industrial s
 
 # Repair Parts
 * [mishin7](https://www.mishin7.com/SHOP/56481/list.html)
-* Our local service shop: 
+* Our local service shop: 柿崎ミシン工業 is the name of repair shop. (Kakizaki sewing machine factory.)
+Map:   https://goo.gl/maps/sPFGnyg7gAUeeRjL9
