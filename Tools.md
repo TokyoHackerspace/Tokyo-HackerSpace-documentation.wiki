@@ -14,6 +14,7 @@ Here is our collection of tools documentation. We have tried to keep it organize
 
 # Other Machines
 * [Shapeoko CNC](Shapeoko_CNC)
+* [Roland CAMM-1 pen plotter / cutter](Roland_CAMM-1_plotter)
 * [3D Scanner: Matter & Form](3D_Scanner_MF_v1)
 * [Sewing Machine Seiko TF-6B](Seiko-TF-6B)
 * [Welder](Welder)
