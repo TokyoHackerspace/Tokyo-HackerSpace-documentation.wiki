@@ -12,11 +12,18 @@ Here is our collection of tools documentation. We have tried to keep it organize
 * [Ultimaker original](Ultimaker)
 * [Printrbot Play](Printrbot_Play)
 
-# Other Machines
-* [Shapeoko CNC](Shapeoko_CNC)
+# Pen plotters and paper cutters
 * [Roland CAMM-1 pen plotter / cutter](Roland_CAMM-1_plotter)
+* [Craft-Robo](Craft-Robo)
+
+# CNC
+* [Shapeoko CNC](Shapeoko_CNC)
+* [PVC 2020 CNC "mini-CNC"](PVC2020CNC)
+
+# 3D Scanner
 * [3D Scanner: Matter & Form](3D_Scanner_MF_v1)
-* [Sewing Machine Seiko TF-6B](Seiko-TF-6B)
+
+# Metal-working, wood-working
 * [Welder](Welder)
 * [Chop-Saw](Chop-Saw)
 * [Grinder](Grinder)
@@ -24,3 +31,6 @@ Here is our collection of tools documentation. We have tried to keep it organize
 * [Jig Saw](Jig_Saw)
 * [Scroll Saw](Scroll_Saw)
 * [Circular Saw](Circular_Saw)
+
+# Other Machines
+* [Sewing Machine Seiko TF-6B](Seiko-TF-6B)
