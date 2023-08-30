@@ -1,0 +1,1 @@
+![](https://github.com/TokyoHackerspace/Tokyo-HackerSpace-documentation/blob/0fcd382d44a9558cb8fca297fe581fc5bff69b0e/Tools/CNC/DIY%202020%20PVC%20Frame%204%20Axis%20CNC.jpg)
