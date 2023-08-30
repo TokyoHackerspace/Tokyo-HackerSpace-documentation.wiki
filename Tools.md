@@ -21,7 +21,7 @@ Here is our collection of tools documentation. We have tried to keep it organize
 * [PVC 2020 CNC "mini-CNC"](PVC2020CNC)
 
 # 3D Scanner
-* [3D Scanner: Matter & Form](3D_Scanner_MF_v1)
+* [Matter & Form ver.1](3D_Scanner_MF_v1)
 
 # Metal-working, wood-working
 * [Welder](Welder)
