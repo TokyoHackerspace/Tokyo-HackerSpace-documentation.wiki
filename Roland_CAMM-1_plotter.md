@@ -9,7 +9,7 @@ Tokyo Hacker Space has a Roland CAMM1 PNC-1100 [vinyl cutter](https://en.wikiped
 ![image](https://github.com/TokyoHackerspace/Tokyo-HackerSpace-documentation/assets/3385849/729f7784-e071-405d-959a-5bb8be1c3841)
 
 ## Usage
-1. The easiest way to use it should be to use the software [Inkcut](https://www.codelv.com/projects/inkcut/)
+1. The easiest way to use it should be to use the software [Inkcut](https://www.codelv.com/projects/inkcut/). There is also software for Adobe Illustrator or CortelDRAW (see links below).
 2. In the device settings, use the following settings:
 <img width="765" alt="image" src="https://github.com/TokyoHackerspace/Tokyo-HackerSpace-documentation/assets/3385849/accbf4a7-5d72-4aae-924a-d3c9f2de5bc2">
 <img width="765" alt="image" src="https://github.com/TokyoHackerspace/Tokyo-HackerSpace-documentation/assets/3385849/c1f05b07-91b6-419f-bae7-d0d82840f983">
@@ -22,8 +22,11 @@ Tokyo Hacker Space has a Roland CAMM1 PNC-1100 [vinyl cutter](https://en.wikiped
 7. You should now be able to print by loading any SVG into Inkcut and then sending to device.
 
 ## Media
-The CAMM1 was primarily designed to cut rolls of vinyl to make stickers. There is a knife included that should work for this purpose.
-The knife may also be removed and pens or markers can be inserted assuming they are the right size. You can tape around pens to make them fit properly. 3D printed inserts can also be used to get them to fit.
+* The CAMM1 was primarily designed to cut rolls of vinyl to make stickers. There is a knife included that should work for this purpose.
+* The knife may also be removed and pens or markers can be inserted assuming they are the right size. You can tape around pens to make them fit properly. 3D printed inserts can also be used to get them to fit.
 
 ## Links
+* Old product page: https://www.rolanddga.com/support/products/cutting/camm-1-pnc-1100-24-vinyl-cutter
+* Plugin for Adobe Illustrator or CortelDRAW: https://www.rolanddga.com/support/products/software/cutstudio https://exchange.adobe.com/apps/cc/15901
+* Linux driver to create HPGL. This could be used to interface directly with the plotter for advanced control: https://pldaniels.com/hpgl-distiller/
 * 
