@@ -30,3 +30,5 @@ Tokyo Hacker Space has a Roland CAMM1 PNC-1100 [vinyl cutter](https://en.wikiped
 * Plugin for Adobe Illustrator or CorelDRAW: https://www.rolanddga.com/support/products/software/cutstudio https://exchange.adobe.com/apps/cc/15901
 * Linux driver to create HPGL. This could be used to interface directly with the plotter for advanced control: https://pldaniels.com/hpgl-distiller/
 * Users Manual (close, but not exact model : https://downloadcenter.rolanddg.com/contents/manuals/CX-24_12_USERS_MANUAL_EN_R6.pdf
+* InkCut plugin for InkScape : https://github.com/inkcut/inkcut
+
