@@ -45,15 +45,17 @@ Student memberships ¥2500/month give you the same benefits as full members, but
 For more information come visit us on either of our weekly meetings Tuesday or Wednesday evening at 7:30pm and talk to one of the members about membership.
 
 # Support
-Members have two options for paying their membership:
+Members have THREE options for paying their membership:
 * Pay the box : There is a electronic machine to the left of the doorway in the office space. Insert 5000 yen (either a single bill, or 5x 1000 yen bills) in the red bill acceptor. Then press the "Pay membership" button. The machine will print out two receipts. One is for you to keep. Cut the receipt in half and write your name on the other half. Place this one in the donation box for THS. If you insert 10000 yen in the machine, you will need to pay two months membership. The machine cannot make change.
 * Direct Bank Transfer : Perform a direct transfer to our Japan Post account. Branch: 10010, Account: 51731481, トウキョウハッカースペース
+* PayPal : Send to @TokyoHackerSpace. 
 
 ### Donations
-There are three options for making donations:
+There are FOUR options for making donations:
 * Pay the box : There is a electronic machine to the left of the doorway in the office space. Insert 1000, 5000 or 10000 yen bills into the red bill acceptor. Then press the "make donation" button for every 1000 yen inserted. The machine will print out a receipt for every 1000 yen.
 * You can donate coins by putting them in the "donation box" sitting in front of the electronic machine.
 * Direct Bank Transfer : Perform a direct transfer to our Japan Post account. Branch: 10010, Account: 51731481, トウキョウハッカースペース
+* PayPal : Send to @TokyoHackerSpace. 
 
 ## Rules
 * THS does not accept material donations. We do not want your old laptops, computer parts, broken electronics, tools, etc. We do not want to fix your stuff. We do not want to become a waste center. 
