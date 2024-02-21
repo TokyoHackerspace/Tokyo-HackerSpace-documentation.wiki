@@ -89,6 +89,8 @@ RS carries a good chunk of the POWERS small mechanical inventory:
 * [Super viva Home](https://www.vivahome.co.jp/)
 
 # Electronics
+THS also has some electronics inventory that you can have in exchange for a donation. See [this wiki page](https://github.com/TokyoHackerspace/Tokyo-HackerSpace-documentation/wiki/Tools)
+
 ## Shops in Akihabara and online
 * [Akizuki Denshi](https://akizukidenshi.com/)
 * [Sengoku](https://www.sengoku.co.jp/)
