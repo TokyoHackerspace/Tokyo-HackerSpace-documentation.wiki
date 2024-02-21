@@ -34,3 +34,6 @@ Here is our collection of tools documentation. We have tried to keep it organize
 
 # Other Machines
 * [Sewing Machine Seiko TF-6B](Seiko-TF-6B)
+
+# Electronics
+We have several boxes of ICs, labeled by a number like Box 1 ... 9. A spreadsheet that was created a while back can be found [here](https://docs.google.com/spreadsheets/d/1dC9WG9Xty-1LYmaHQCRxGtUkz3LsiUHArEHI1y0IxR8/edit#gid=1173531795). 
