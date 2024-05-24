@@ -1,5 +1,14 @@
 # Our Maker Map
-`<img src="https://www.google.com/maps/d/embed?mid=1tfBwCvs0c4WTLjt6wErFI0xQJccsJfA&ehbc=2E312F" width="640" height="480"></img>`
+We have made a [Maker's Guide Map](https://www.google.com/maps/d/u/0/viewer?mid=1tfBwCvs0c4WTLjt6wErFI0xQJccsJfA&ll=35.60301469691025%2C138.28698421484563&z=6) for Japan. It has points of interest including:
+* Electronics Shops
+* Crafting
+* Arcade, Retro Gaming & computers
+* Modern Computing
+* Tourism
+* Cultural Craft tourism
+* Maker Spaces and Co-working
+* Game Bars
+* Other
 
 
 # Monotaro by topic
@@ -62,8 +71,9 @@ Monotaro also has a wide selection of extrusion, as well as all the other parts:
 * http://jp.misumi-ec.com/
 
 ### POWERS mechanical parts
-These parts can be found in a few shops in Akihabara, as well as online.
+These parts can be found in a few shops in Akihabara (Sengoku), as well as online.
 * http://www.powers-rainbow.com
+
 RS carries a good chunk of the POWERS small mechanical inventory:
 * http://jp.rs-online.com/web/c/pneumatics-hydraulics-power-transmission/power-transmission-gears/worm-gears/
 
@@ -120,12 +130,13 @@ They offer a wide variety of plastics
 
 # Leatherworking
 * [Craft in Ogikubo](http://www.craftsha.co.jp/)
+See our [Maker's Guide Map](https://www.google.com/maps/d/u/0/viewer?mid=1tfBwCvs0c4WTLjt6wErFI0xQJccsJfA&ll=35.60301469691025%2C138.28698421484563&z=6) under the crafting section for more leathercraft shops.
 
 # Jewelry making
 [Seaforce](https://en.seaforce.co.jp/) sells a variety of jewelry and crafting tools including ultrasonic cleaners and laser cutters.
 
 # Sewing
-* Nippori Fabric Town has a whole street of fabric and crafts shops
+* Nippori Fabric Town has a whole street of fabric and crafts shops. See our [Maker's Guide Map](https://www.google.com/maps/d/u/0/viewer?mid=1tfBwCvs0c4WTLjt6wErFI0xQJccsJfA&ll=35.60301469691025%2C138.28698421484563&z=6) under the crafting section.
 
 # Tools
 * [Monotaro](http://www.monotaro.com/)
