@@ -63,7 +63,23 @@ These parts can be found in a few shops in Akihabara, as well as online.<br>
 RS carries a good chunk of the POWERS small mechanical inventory:
 * http://jp.rs-online.com/web/c/pneumatics-hydraulics-power-transmission/power-transmission-gears/worm-gears/
 
-# Acrylic
+## Sheetmetal Manufacturing
+[Kaneyoshidesu](https://www.kaneyoshidesu.co.jp/) can process all your sheet-metal needs, including:
+* Laser cutting
+* Bending
+* Welding and surface treatments
+They can process a variety of materials as well (up to 30mm):
+* Iron
+* Stainless steel
+* Aluminum
+* Copper
+* Brass
+* Titanium
+* Acrylic
+* Wood
+* Paper / cardstock
+
+# Acrylic & other plastics
 ## Sheets for laser cutting
 * [@ Monotaro](https://www.monotaro.com/s/?c=&q=%E3%82%A2%E3%82%AF%E3%83%AA%E3%83%AB%E6%9D%BF)
 * [アクリルオーダー](https://acrylic-online.com/)
@@ -72,6 +88,27 @@ RS carries a good chunk of the POWERS small mechanical inventory:
 
 ## Casting
 * [Acrylic One Japan](https://www.acryliconejapan.com/english/purchase/)
+
+## Various Plastics
+[Cutpla.com](https://www.cutpla.com/) provides a wide variety of plastics services and materials:
+* Plate and flatbar
+* Round Bar
+* Processing (manufacturing of parts)
+* Plastics
+** Nylon
+** Duracon
+** Bakelite
+** Polycarbonate
+** UHMD Polyethylene
+** PPEK
+** PPS
+** Teflon (PTFE)
+** PVC
+** Acrylic
+** PET
+** Polyethylene
+** Polypropylene
+** ABS
 
 # Woodworking
 
