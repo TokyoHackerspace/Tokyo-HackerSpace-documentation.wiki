@@ -1,3 +1,7 @@
+# Our Maker Map
+`<img src="https://www.google.com/maps/d/embed?mid=1tfBwCvs0c4WTLjt6wErFI0xQJccsJfA&ehbc=2E312F" width="640" height="480"></img>`
+
+
 # Monotaro by topic
 [Monotaro](http://www.monotaro.com) is a great online hardware store. It could be compared to [McMaster-Carr](http://www.mcmaster.com), but less easy to navigate (McMaster is almost entirely picture card driven. It is teh awesomes).
 
@@ -52,13 +56,13 @@ The following shops sell direct, and take internet orders<br>
 * http://www.monotaro.com/g/00263340/
 
 Monotaro also has a wide selection of extrusion, as well as all the other parts:
-* [http://www.monotaro.com/s/c-85394/ Aluminum Frame materials]
+* [Aluminum Frame materials)](http://www.monotaro.com/s/c-85394/)
 
 ## Mechanical Parts
 * http://jp.misumi-ec.com/
 
 ### POWERS mechanical parts
-These parts can be found in a few shops in Akihabara, as well as online.<br>
+These parts can be found in a few shops in Akihabara, as well as online.
 * http://www.powers-rainbow.com
 RS carries a good chunk of the POWERS small mechanical inventory:
 * http://jp.rs-online.com/web/c/pneumatics-hydraulics-power-transmission/power-transmission-gears/worm-gears/
@@ -68,6 +72,7 @@ RS carries a good chunk of the POWERS small mechanical inventory:
 * Laser cutting
 * Bending
 * Welding and surface treatments
+
 They can process a variety of materials as well (up to 30mm):
 * Iron
 * Stainless steel
@@ -91,24 +96,25 @@ They can process a variety of materials as well (up to 30mm):
 
 ## Various Plastics
 [Cutpla.com](https://www.cutpla.com/) provides a wide variety of plastics services and materials:
-* Plate and flatbar
+* Plate and flat bar
 * Round Bar
 * Processing (manufacturing of parts)
-* Plastics
-** Nylon
-** Duracon
-** Bakelite
-** Polycarbonate
-** UHMD Polyethylene
-** PPEK
-** PPS
-** Teflon (PTFE)
-** PVC
-** Acrylic
-** PET
-** Polyethylene
-** Polypropylene
-** ABS
+
+They offer a wide variety of plastics
+* Nylon
+* Duracon
+* Bakelite
+* Polycarbonate
+* UHMD Polyethylene
+* PPEK
+* PPS
+* Teflon (PTFE)
+* PVC
+* Acrylic
+* PET
+* Polyethylene
+* Polypropylene
+* ABS
 
 # Woodworking
 
