@@ -1,4 +1,5 @@
 Tokyo HackerSpace was founded around May 23rd, 2009. Mitch Altman had come to Japan to give a speak about starting hackerspaces at a Tokyo Barcamp. During his speech, Chris Shannon registered the tokyohackerspace.com domain. The Majority of co-founders then joined our first forum (google groups) between the 23rd and 29th.
+[The BarCamp that started it all](https://www.flickr.com/photos/jimgris/albums/72157618258577487/) (2009/05/16)
 
 Our first meeting was June 9th, 2009. Initially we were meeting in various bars and venues around Tokyo.
 
@@ -8,12 +9,28 @@ We moved into our first location August 20th.
 
 Our first members social / BBQ party was August 25th.
 
-Our first Open house ("DITLO: Day in the life of THS") was September 6th.
+Our first Open house, "[A Day In The Life Of THS](https://www.flickr.com/photos/jimgris/albums/72157622267866446/)" was September 6th, 2009.
+
+
+A lot of info could be gleaned from our [old google forum](https://groups.google.com/g/tokyohackerspace).
+
+# In the beginning... (2009/05/16 - 2009/08/20)
+2009/05/16 - BarCamp, in which Mitch Altman introduced the concept of makerspaces. Chris Shannon registers the THS domain name
+2009/05/23 - Saturday : first meetup on THS founders. I think this was at The Pink Cow.
+2009/06/09 - Tuesday : First Tuesday night open house. This tradition has continued ever since. I don't remember the bar.
+2009/07/27 - First Class: WTF is a resistor; An introduction to Electronics, by Akiba and MRE. Held in a church basement. Coincidentally, less than 50 meters from the future first home of THS.  
+
+# Shirokanedai Era (20009/08 - ??)
+2009/08/20 - moved into Shirokanedai house
+2009/08/25 - first event in Shirokandai : members and friends BBQ party
+2009/09/06 - first public event: DITLO [A Day In The Life Of THS](https://www.flickr.com/photos/jimgris/albums/72157622267866446/)
+2010/05/24 - [Tokyo Make Meeting 05](https://www.flickr.com/photos/jimgris/albums/72157623995565681/). In these early days of Make meetings, we volunteered as well as set up and ran a soldering and kit building station
 
 
 
-# Shirokanedai Era (August 2009 - ??)
 [Make Magazine Tour and clips video of Shirokanedai, including early Safecast](https://www.youtube.com/watch?app=desktop&v=kEN6Ll_MXlg)
+[ShootTokyo visit](https://shoottokyo.com/blog/tokyo-hacker-space)
+[MAKE interviews Akiba : How THS responded to March 11th](https://makezine.com/article/home/hackerspace-happenings-make-interviews-tokyos-akiba/)
 
 # Shibuya Era (?? - ??)
 [Shibuya office with Ian from Dangerous Prototypes](https://www.youtube.com/watch?app=desktop&v=BncntLpdiAw)
@@ -21,6 +38,11 @@ After the owner of the Shirokanedai space informed us they were selling the land
 
 # Nogizaka Era (?? - ??)
 One of our founding members owned a restaurant and catering business and had recently lost one of the tenants of their shared storage space in Nogizaka. So THS was able to move in and have a bit more freedom to do certain activities. While it remained cramped, it was nice to be able to do a few things not normally allowed in an office environment.
+[48-hour Akihabara speed run](https://hackaday.com/2014/11/03/hackadays-48-hour-tokyo-speedrun/)
+
+2014/04/12 THS organizes and hosts MakerCamp at MONO
+2014/06/28 We do it again with Hakushon: Summer Fun at MONO
+2014/10/14 [Masa presents THS at OSC 2014](https://www.slideshare.net/slideshow/tokyo-hackerspace-40418107/40418107)
 
 
 # Naka Itabashi Era (?? - ??)
