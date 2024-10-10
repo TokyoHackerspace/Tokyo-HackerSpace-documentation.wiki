@@ -28,6 +28,7 @@ A lot of info could be gleaned from our [old google forum](https://groups.google
 * 2009/11/23-24 : [Tokyo Make meeting 04](https://www.flickr.com/photos/jimgris/albums/72157622868133662/)
 * 2010/05/24 : [Tokyo Make Meeting 05](https://www.flickr.com/photos/jimgris/albums/72157623995565681/). In these early days of Make meetings, we volunteered as well as set up and ran a soldering and kit building station
 * 2010/09/18 : Democrats Abroad BBQ ([video slideshow](https://www.youtube.com/watch?v=5kvd2fwPs6U))
+* 2011/03/11 : Great Tohoku earthquake and tsunami. See our [2011 Tohoku Quake](2011-Tohoku-Earthquake-and-Tsunami) page
 
 [Make Magazine Tour and clips video of Shirokanedai, including early Safecast](https://www.youtube.com/watch?app=desktop&v=kEN6Ll_MXlg)
 
