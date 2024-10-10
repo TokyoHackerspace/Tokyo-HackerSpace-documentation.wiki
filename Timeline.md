@@ -15,18 +15,19 @@ Our first Open house, "[A Day In The Life Of THS](https://www.flickr.com/photos/
 A lot of info could be gleaned from our [old google forum](https://groups.google.com/g/tokyohackerspace).
 
 # In the beginning... (2009/05/16 - 2009/08/20)
-* 2009/05/16 - BarCamp, in which Mitch Altman introduced the concept of makerspaces. Chris Shannon registers the THS domain name
-* 2009/05/23 - Saturday : first meetup on THS founders. I think this was at The Pink Cow.
-* 2009/06/09 - Tuesday : First Tuesday night open house. This tradition has continued ever since. I don't remember the bar.
-* 2009/07/12 - Lauren presented a [lightning round pitch about THS](https://www.slideshare.net/slideshow/ths-lightening-round/1710395#2)
-* 2009/07/27 - First Class: WTF is a resistor; An introduction to Electronics, by Akiba and MRE. Held in a church basement. Coincidentally, less than 50 meters from the future first home of THS.  
+* 2009/05/16 : BarCamp, in which Mitch Altman introduced the concept of makerspaces. Chris Shannon registers the THS domain name
+* 2009/05/23 : Saturday : first meetup on THS founders. I think this was at The Pink Cow.
+* 2009/06/09 : Tuesday : First Tuesday night open house. This tradition has continued ever since. I don't remember the bar.
+* 2009/07/12 : Lauren presented a [lightning round pitch about THS](https://www.slideshare.net/slideshow/ths-lightening-round/1710395#2)
+* 2009/07/27 : First Class: WTF is a resistor; An introduction to Electronics, by Akiba and MRE. Held in a church basement. Coincidentally, less than 50 meters from the future first home of THS.  
 
 # Shirokanedai Era (20009/08 - ??)
-* 2009/08/20 - moved into Shirokanedai house
-* 2009/08/25 - first event in Shirokandai : members and friends BBQ party
-* 2009/09/06 - first public event: DITLO [A Day In The Life Of THS](https://www.flickr.com/photos/jimgris/albums/72157622267866446/)
-* 2010/05/24 - [Tokyo Make Meeting 05](https://www.flickr.com/photos/jimgris/albums/72157623995565681/). In these early days of Make meetings, we volunteered as well as set up and ran a soldering and kit building station
-* 2010/09/18 - public BBQ ([video slideshow](https://www.youtube.com/watch?v=5kvd2fwPs6U))
+* 2009/08/20 : moved into Shirokanedai house
+* 2009/08/25 : first event in Shirokandai : members and friends BBQ party
+* 2009/09/06 : first public event: DITLO [A Day In The Life Of THS](https://www.flickr.com/photos/jimgris/albums/72157622267866446/)
+* 2009/11/23-24 : [Tokyo Make meeting 04](https://www.flickr.com/photos/jimgris/albums/72157622868133662/)
+* 2010/05/24 : [Tokyo Make Meeting 05](https://www.flickr.com/photos/jimgris/albums/72157623995565681/). In these early days of Make meetings, we volunteered as well as set up and ran a soldering and kit building station
+* 2010/09/18 : Democrats Abroad BBQ ([video slideshow](https://www.youtube.com/watch?v=5kvd2fwPs6U))
 
 [Make Magazine Tour and clips video of Shirokanedai, including early Safecast](https://www.youtube.com/watch?app=desktop&v=kEN6Ll_MXlg)
 
@@ -44,11 +45,11 @@ One of our founding members owned a restaurant and catering business and had rec
 
 [48-hour Akihabara speed run](https://hackaday.com/2014/11/03/hackadays-48-hour-tokyo-speedrun/)
 
-* 2014/04/12 THS organizes and hosts [MakerCamp](https://tokyohackerspace.doorkeeper.jp/events/9454) at MONO
+* 2014/04/12 : THS organizes and hosts [MakerCamp](https://tokyohackerspace.doorkeeper.jp/events/9454) at MONO
 ** [Yengawa Lab report](https://lab.yengawa.com/2014/04/22/tokyo-makercamp/)
 ** [Masa's MakerCamp photo album](https://www.flickr.com/photos/tsukaman/albums/72157643823284344/)
-* 2014/06/28 We do it again with [ハクション: Summer Fun!](https://tokyohackerspace.doorkeeper.jp/events/11000) at MONO
-* 2014/10/14 [Masa presents THS at OSC 2014](https://www.slideshare.net/slideshow/tokyo-hackerspace-40418107/40418107)
+* 2014/06/28 : We do it again with [ハクション: Summer Fun!](https://tokyohackerspace.doorkeeper.jp/events/11000) at MONO
+* 2014/10/14 : [Masa presents THS at OSC 2014](https://www.slideshare.net/slideshow/tokyo-hackerspace-40418107/40418107)
 
 
 # Naka Itabashi Era (?? - ??)
