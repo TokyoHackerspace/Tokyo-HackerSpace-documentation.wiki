@@ -46,8 +46,8 @@ One of our founding members owned a restaurant and catering business and had rec
 [48-hour Akihabara speed run](https://hackaday.com/2014/11/03/hackadays-48-hour-tokyo-speedrun/)
 
 * 2014/04/12 : THS organizes and hosts [MakerCamp](https://tokyohackerspace.doorkeeper.jp/events/9454) at MONO
-** [Yengawa Lab report](https://lab.yengawa.com/2014/04/22/tokyo-makercamp/)
-** [Masa's MakerCamp photo album](https://www.flickr.com/photos/tsukaman/albums/72157643823284344/)
+* * [Yengawa Lab report](https://lab.yengawa.com/2014/04/22/tokyo-makercamp/)
+* * [Masa's MakerCamp photo album](https://www.flickr.com/photos/tsukaman/albums/72157643823284344/)
 * 2014/06/28 : We do it again with [ハクション: Summer Fun!](https://tokyohackerspace.doorkeeper.jp/events/11000) at MONO
 * 2014/10/14 : [Masa presents THS at OSC 2014](https://www.slideshare.net/slideshow/tokyo-hackerspace-40418107/40418107)
 
