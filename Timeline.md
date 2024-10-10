@@ -21,7 +21,7 @@ A lot of info could be gleaned from our [old google forum](https://groups.google
 * 2009/07/12 : Lauren presented a [lightning round pitch about THS](https://www.slideshare.net/slideshow/ths-lightening-round/1710395#2)
 * 2009/07/27 : First Class: WTF is a resistor; An introduction to Electronics, by Akiba and MRE. Held in a church basement. Coincidentally, less than 50 meters from the future first home of THS.  
 
-# Shirokanedai Era (20009/08 - ??)
+# Shirokanedai Era (2009/08 - 2012/08)
 * 2009/08/20 : moved into Shirokanedai house
 * 2009/08/25 : first event in Shirokandai : members and friends BBQ party
 * 2009/09/06 : first public event: DITLO [A Day In The Life Of THS](https://www.flickr.com/photos/jimgris/albums/72157622267866446/)
@@ -35,10 +35,13 @@ A lot of info could be gleaned from our [old google forum](https://groups.google
 
 [MAKE interviews Akiba : How THS responded to March 11th](https://makezine.com/article/home/hackerspace-happenings-make-interviews-tokyos-akiba/)
 
-# Shibuya Era (?? - ??)
+# Shibuya Era (2012/08 - ??)
 After the owner of the Shirokanedai space informed us they were selling the land (now there is a huge apartment complex covering the two lots they owned), Shibuya was a temporary home for the space. We were co-locating with in an office building just a few minutes walk from Shibuya scramble. While this was super convenient, our portion of space was quite small, and we were limited in the kinds of activities we could do there. We are very thankful to the people in the office that donated space to us while we looked around for other options.
 
 [Shibuya office with Ian from Dangerous Prototypes](https://www.youtube.com/watch?app=desktop&v=BncntLpdiAw)
+
+2012/08/21 : Shibuya move-in party ([Akafugu report)](https://www.akafugu.jp/posts/blog/2012_08_22-Tokyo-HackerSpace-Moving-In-Party/)
+2012/10 : Akafugu held [clock assembly classes](https://www.akafugu.jp/posts/blog/2012_09_28-Soldering-classes-at-Tokyo-Hacker-Space/)
 
 # Nogizaka Era (?? - ??)
 One of our founding members owned a restaurant and catering business and had recently lost one of the tenants of their shared storage space in Nogizaka. So THS was able to move in and have a bit more freedom to do certain activities. While it remained cramped, it was nice to be able to do a few things not normally allowed in an office environment.
@@ -54,3 +57,6 @@ One of our founding members owned a restaurant and catering business and had rec
 
 # Naka Itabashi Era (?? - ??)
 Finally THS was able to get back into a large, open space with few restrictions. The space consists of a LARGE garage space, and a meeting room above.
+
+2015/06/20 : [Makery visits and reports about the new space](https://www.makery.info/en/2015/07/20/comment-le-tokyo-hackerspace-hacke-son-espace/)
+
