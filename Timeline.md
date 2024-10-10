@@ -37,7 +37,7 @@ A lot of info could be gleaned from our [old google forum](https://groups.google
 [MAKE interviews Akiba : How THS responded to March 11th](https://makezine.com/article/home/hackerspace-happenings-make-interviews-tokyos-akiba/)
 
 # Shibuya Era (2012/08 - ??)
-After the owner of the Shirokanedai space informed us they were selling the land (now there is a huge apartment complex covering the two lots they owned), Shibuya was a temporary home for the space. We were co-locating with in an office building just a few minutes walk from Shibuya scramble. While this was super convenient, our portion of space was quite small, and we were limited in the kinds of activities we could do there. We are very thankful to the people in the office that donated space to us while we looked around for other options.
+After the owner of the Shirokanedai space informed us they were selling the land (now there is a huge [condo building](https://maps.app.goo.gl/YFcHebvF5Pk9JE18A) covering the two lots they owned), Shibuya was a temporary home for the space. We were co-locating with in an office building just a few minutes walk from Shibuya scramble. While this was super convenient, our portion of space was quite small, and we were limited in the kinds of activities we could do there. We are very thankful to the people in the office that donated space to us while we looked around for other options.
 
 [Shibuya office with Ian from Dangerous Prototypes](https://www.youtube.com/watch?app=desktop&v=BncntLpdiAw)
 
