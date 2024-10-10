@@ -18,6 +18,7 @@ A lot of info could be gleaned from our [old google forum](https://groups.google
 * 2009/05/16 - BarCamp, in which Mitch Altman introduced the concept of makerspaces. Chris Shannon registers the THS domain name
 * 2009/05/23 - Saturday : first meetup on THS founders. I think this was at The Pink Cow.
 * 2009/06/09 - Tuesday : First Tuesday night open house. This tradition has continued ever since. I don't remember the bar.
+* 2009/07/12 - Lauren presented a [lightning round pitch about THS](https://www.slideshare.net/slideshow/ths-lightening-round/1710395#2)
 * 2009/07/27 - First Class: WTF is a resistor; An introduction to Electronics, by Akiba and MRE. Held in a church basement. Coincidentally, less than 50 meters from the future first home of THS.  
 
 # Shirokanedai Era (20009/08 - ??)
