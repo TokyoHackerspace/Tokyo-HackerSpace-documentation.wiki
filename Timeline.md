@@ -27,7 +27,9 @@ A lot of info could be gleaned from our [old google forum](https://groups.google
 * 2010/05/24 - [Tokyo Make Meeting 05](https://www.flickr.com/photos/jimgris/albums/72157623995565681/). In these early days of Make meetings, we volunteered as well as set up and ran a soldering and kit building station
 
 [Make Magazine Tour and clips video of Shirokanedai, including early Safecast](https://www.youtube.com/watch?app=desktop&v=kEN6Ll_MXlg)
+
 [ShootTokyo visit](https://shoottokyo.com/blog/tokyo-hacker-space)
+
 [MAKE interviews Akiba : How THS responded to March 11th](https://makezine.com/article/home/hackerspace-happenings-make-interviews-tokyos-akiba/)
 
 # Shibuya Era (?? - ??)
