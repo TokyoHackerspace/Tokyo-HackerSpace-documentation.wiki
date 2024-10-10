@@ -43,7 +43,7 @@ After the owner of the Shirokanedai space informed us they were selling the land
 2012/08/21 : Shibuya move-in party ([Akafugu report)](https://www.akafugu.jp/posts/blog/2012_08_22-Tokyo-HackerSpace-Moving-In-Party/)
 2012/10 : Akafugu held [clock assembly classes](https://www.akafugu.jp/posts/blog/2012_09_28-Soldering-classes-at-Tokyo-Hacker-Space/)
 
-# Nogizaka Era (?? - ??)
+# Nogizaka Era (?? - 2015/03)
 One of our founding members owned a restaurant and catering business and had recently lost one of the tenants of their shared storage space in Nogizaka. So THS was able to move in and have a bit more freedom to do certain activities. While it remained cramped, it was nice to be able to do a few things not normally allowed in an office environment.
 
 [48-hour Akihabara speed run](https://hackaday.com/2014/11/03/hackadays-48-hour-tokyo-speedrun/)
@@ -55,7 +55,7 @@ One of our founding members owned a restaurant and catering business and had rec
 * 2014/10/14 : [Masa presents THS at OSC 2014](https://www.slideshare.net/slideshow/tokyo-hackerspace-40418107/40418107)
 
 
-# Naka Itabashi Era (?? - ??)
+# Naka Itabashi Era (2015/03 - ??)
 Finally THS was able to get back into a large, open space with few restrictions. The space consists of a LARGE garage space, and a meeting room above.
 
 2015/06/20 : [Makery visits and reports about the new space](https://www.makery.info/en/2015/07/20/comment-le-tokyo-hackerspace-hacke-son-espace/)
