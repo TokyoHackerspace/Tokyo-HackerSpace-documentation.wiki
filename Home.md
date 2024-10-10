@@ -8,3 +8,4 @@ We have divided it roughly into the following pages:
 * [Tools & Equipment docs](Tools)
 * [Shopping for supplies and materials](Shopping)
 * [Tips for maker travelers in Japan](Travelers)
+* [A (mostly) complete timeline](Timeline)
