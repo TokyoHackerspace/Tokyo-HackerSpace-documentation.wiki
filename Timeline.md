@@ -26,6 +26,7 @@ A lot of info could be gleaned from our [old google forum](https://groups.google
 * 2009/08/25 - first event in Shirokandai : members and friends BBQ party
 * 2009/09/06 - first public event: DITLO [A Day In The Life Of THS](https://www.flickr.com/photos/jimgris/albums/72157622267866446/)
 * 2010/05/24 - [Tokyo Make Meeting 05](https://www.flickr.com/photos/jimgris/albums/72157623995565681/). In these early days of Make meetings, we volunteered as well as set up and ran a soldering and kit building station
+* 2010/09/18 - public BBQ ([video slideshow](https://www.youtube.com/watch?v=5kvd2fwPs6U))
 
 [Make Magazine Tour and clips video of Shirokanedai, including early Safecast](https://www.youtube.com/watch?app=desktop&v=kEN6Ll_MXlg)
 
@@ -34,15 +35,19 @@ A lot of info could be gleaned from our [old google forum](https://groups.google
 [MAKE interviews Akiba : How THS responded to March 11th](https://makezine.com/article/home/hackerspace-happenings-make-interviews-tokyos-akiba/)
 
 # Shibuya Era (?? - ??)
-[Shibuya office with Ian from Dangerous Prototypes](https://www.youtube.com/watch?app=desktop&v=BncntLpdiAw)
 After the owner of the Shirokanedai space informed us they were selling the land (now there is a huge apartment complex covering the two lots they owned), Shibuya was a temporary home for the space. We were co-locating with in an office building just a few minutes walk from Shibuya scramble. While this was super convenient, our portion of space was quite small, and we were limited in the kinds of activities we could do there. We are very thankful to the people in the office that donated space to us while we looked around for other options.
+
+[Shibuya office with Ian from Dangerous Prototypes](https://www.youtube.com/watch?app=desktop&v=BncntLpdiAw)
 
 # Nogizaka Era (?? - ??)
 One of our founding members owned a restaurant and catering business and had recently lost one of the tenants of their shared storage space in Nogizaka. So THS was able to move in and have a bit more freedom to do certain activities. While it remained cramped, it was nice to be able to do a few things not normally allowed in an office environment.
+
 [48-hour Akihabara speed run](https://hackaday.com/2014/11/03/hackadays-48-hour-tokyo-speedrun/)
 
-* 2014/04/12 THS organizes and hosts MakerCamp at MONO
-* 2014/06/28 We do it again with Hakushon: Summer Fun at MONO
+* 2014/04/12 THS organizes and hosts [MakerCamp](https://tokyohackerspace.doorkeeper.jp/events/9454) at MONO
+** [Yengawa Lab report](https://lab.yengawa.com/2014/04/22/tokyo-makercamp/)
+** [Masa's MakerCamp photo album](https://www.flickr.com/photos/tsukaman/albums/72157643823284344/)
+* 2014/06/28 We do it again with [ハクション: Summer Fun!](https://tokyohackerspace.doorkeeper.jp/events/11000) at MONO
 * 2014/10/14 [Masa presents THS at OSC 2014](https://www.slideshare.net/slideshow/tokyo-hackerspace-40418107/40418107)
 
 
