@@ -15,22 +15,15 @@ Our first Open house ("DITLO: Day in the life of THS") was September 6th.
 
 ## visit
 ### Location
-Tokyo Hackerspace is conveniently located near Naka-itabashi which is a 15 minute train ride on the Tobu Tojo Line from Ikebukuro Station.
+Tokyo Hackerspace is conveniently located between Nogizaka and Aoyama-itchome stations.
 
-Our address is: 〒173-0021 Tōkyō-to, Itabashi-ku, Yayoichō, 40−7
+Our address is: Azalea Akasaka #102, 12-13, Akasaka 8-chome, Minato-ku, Tokyo, 107-0052, JAPAN
 
-In Japanese: 〒173-0021東京都板橋区弥生町40-7
+In Japanese: 〒107-0052 東京都港区赤坂8丁目12−13 アゼリア赤坂 102
+
+Google Map: [Tokyo Hackerspace on Google maps](https://maps.app.goo.gl/o11GoW39Rn1tcig27)
 
 
-### Directions
-From Ikebukuro, take Tobu Tojo local line to Naka-Itabashi station. Typically leaving from Track 4 or 5.
-At Naka-Itabashi Station, please use the SOUTH exit.
-Turn RIGHT at the street in front of the bicycle park.
-At ”Matsuobushi Ramen/Doli Asian Restaurant” turn RIGHT
-Now you have a choice!
-
-Follow this street all the way to the river. There is a bridge in front of you crossing a river. Do not cross the river. Instead turn LEFT. We are the 4th building (the one on the corner)
-Or, Follow this street until the 3rd LEFT. Turn here. At the next cross street, turn right. Follow it to the river. We are right on the corner, on the right side.
 
 ## Join
 Tokyo Hackerspace is the only Tokyo based workspace that is not for profit with an open membership. The only requirements to become a member of Tokyo Hackerspace are that you are 18 years of age or older, and that you have come to our open meetings 2-3 times to get to know us, and so that we can get to know you.
@@ -39,9 +32,9 @@ Tokyo Hackerspace is the only Tokyo based workspace that is not for profit with 
 Here is our [bylaws document](https://docs.google.com/document/d/1LCwXmutekdiuBE51hjATjo25Dk9w8-ueq2wImzSNJqE/edit?usp=sharing).
 
 ### Membership Tiers
-Full Membership ¥5000/month gives you full access to the hackerspace 24hrs a day, though we ask you to work quietly past 8pm. Full access to all the tools that are on the premises, and discounts on classes and events that are held at the hackerspace.
+Full Membership ¥7000/month gives you full access to the hackerspace 24hrs a day, though we ask you to work quietly past 8pm. Full access to all the tools that are on the premises, and discounts on classes and events that are held at the hackerspace.
 
-Student memberships ¥2500/month give you the same benefits as full members, but at a discounted price. Please be prepared to show proof of your student status.
+Student memberships ¥3500/month give you the same benefits as full members, but at a discounted price. Please be prepared to show proof of your student status.
 For more information come visit us on either of our weekly meetings Tuesday or Wednesday evening at 7:30pm and talk to one of the members about membership.
 
 # Support
@@ -51,8 +44,7 @@ Members have THREE options for paying their membership:
 * PayPal : Send to @TokyoHackerSpace. 
 
 ### Donations
-There are FOUR options for making donations:
-* Pay the box : There is a electronic machine to the left of the doorway in the office space. Insert 1000, 5000 or 10000 yen bills into the red bill acceptor. Then press the "make donation" button for every 1000 yen inserted. The machine will print out a receipt for every 1000 yen.
+There are THREE options for making donations:
 * You can donate coins by putting them in the "donation box" sitting in front of the electronic machine.
 * Direct Bank Transfer : Perform a direct transfer to our Japan Post account. Branch: 10010, Account: 51731481, トウキョウハッカースペース
 * PayPal : Send to @TokyoHackerSpace. 
