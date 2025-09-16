@@ -8,17 +8,20 @@ Here is our collection of tools documentation. We have tried to keep it organize
 * [Amano VF-5HN smoke-eater](Amano_VF-5HN)
 
 # 3D Printers
-* [Muto MF-2200D](Muto_MF-2200D)
-* [Ultimaker original](Ultimaker)
 * [Printrbot Play](Printrbot_Play)
+* ~~[Muto MF-2200D](Muto_MF-2200D)~~ THS no longer owns this printer
+* ~~[Ultimaker original](Ultimaker)~~ THS no longer owns this printer
+
+
 
 # Pen plotters and paper cutters
 * [Roland CAMM-1 pen plotter / cutter](Roland_CAMM-1_plotter)
 * [Craft-Robo](Craft-Robo)
 
 # CNC
-* [Shapeoko CNC](Shapeoko_CNC)
 * [PVC 2020 CNC "mini-CNC"](PVC2020CNC)
+* ~~[Shapeoko CNC](Shapeoko_CNC)~~ THS no longer owns this machine
+
 
 # 3D Scanner
 * [Matter & Form ver.1](3D_Scanner_MF_v1)
