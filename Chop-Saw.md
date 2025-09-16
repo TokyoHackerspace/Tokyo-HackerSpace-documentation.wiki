@@ -1,4 +1,4 @@
-![Yamazen KZ-355 chopsaw](Tools/Chopsaw/20250916_223035.jpg)
+[[https://github.com/TokyoHackerspace/Tokyo-HackerSpace-documentation/blob/e24216f2b309b696a779371753db80a811ffc88f/Tools/Chopsaw/20250916_223035.jpg|width = 400px]] [[https://github.com/TokyoHackerspace/Tokyo-HackerSpace-documentation/blob/e24216f2b309b696a779371753db80a811ffc88f/Tools/Chopsaw/20250916_223043.jpg|width = 400px]]
 
 The chop saw is used to cut metal materials, such as steel or aluminum tube and L Beam.
 It is Model KZ-355 by Yamazen.
