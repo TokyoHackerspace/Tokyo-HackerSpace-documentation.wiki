@@ -24,12 +24,12 @@ Here is our collection of tools documentation. We have tried to keep it organize
 * [Matter & Form ver.1](3D_Scanner_MF_v1)
 
 # Milling and Drilling
-* Grizzly Mill
-* Proxxon Mill
-* Power tool drills
+* [Grizzly mill](Grizzly mill)
+* [Proxxon mill](Proxxon mill)
+* [Power tool drills](power tool drills)
 
 # Cutting and Grinding
-* Proxxon and Dremel Tools
+* [rotary tools](rotary tools)
 * [Chop-Saw](Chop-Saw)
 * [Grinder](Grinder)
 * [Pedestal Grinder](Pedestal_Grinder)
@@ -42,10 +42,11 @@ Here is our collection of tools documentation. We have tried to keep it organize
 
 # Other Machines
 * [Sewing Machine Seiko TF-6B](Seiko-TF-6B)
+* [Air compressor](Air compressor)
 
 # Electronics
-* Soldering Irons
-* Oscilloscope
-* Benchtop Power Supplies
+* [Soldering Irons](Soldering Irons)
+* [Oscilloscope : Rigol DS1052e](DS1052e)
+* [Benchtop Power Supplies](Bench PSU)
 
 We have several boxes of ICs, labeled by a number like Box 1 ... 9. A spreadsheet that was created a while back can be found [here](https://docs.google.com/spreadsheets/d/1dC9WG9Xty-1LYmaHQCRxGtUkz3LsiUHArEHI1y0IxR8/edit#gid=1173531795). 
