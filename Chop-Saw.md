@@ -1,3 +1,5 @@
+![Yamazen KZ-355 chopsaw](Tools/Chopsaw/20250916_223035.jpg)
+
 The chop saw is used to cut metal materials, such as steel or aluminum tube and L Beam.
 It is Model KZ-355 by Yamazen.
 It takes a 355 mm abrasive cutting disk. There is a spare cutting disk hanging on the rack near the windows.
