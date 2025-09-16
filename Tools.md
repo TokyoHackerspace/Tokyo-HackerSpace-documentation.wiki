@@ -12,8 +12,6 @@ Here is our collection of tools documentation. We have tried to keep it organize
 * ~~[Muto MF-2200D](Muto_MF-2200D)~~ THS no longer owns this printer
 * ~~[Ultimaker original](Ultimaker)~~ THS no longer owns this printer
 
-
-
 # Pen plotters and paper cutters
 * [Roland CAMM-1 pen plotter / cutter](Roland_CAMM-1_plotter)
 * [Craft-Robo](Craft-Robo)
@@ -22,12 +20,16 @@ Here is our collection of tools documentation. We have tried to keep it organize
 * [PVC 2020 CNC "mini-CNC"](PVC2020CNC)
 * ~~[Shapeoko CNC](Shapeoko_CNC)~~ THS no longer owns this machine
 
-
 # 3D Scanner
 * [Matter & Form ver.1](3D_Scanner_MF_v1)
 
-# Metal-working, wood-working
-* [Welder](Welder)
+# Milling and Drilling
+* Grizzly Mill
+* Proxxon Mill
+* Power tool drills
+
+# Cutting and Grinding
+* Proxxon and Dremel Tools
 * [Chop-Saw](Chop-Saw)
 * [Grinder](Grinder)
 * [Pedestal Grinder](Pedestal_Grinder)
@@ -35,8 +37,15 @@ Here is our collection of tools documentation. We have tried to keep it organize
 * [Scroll Saw](Scroll_Saw)
 * [Circular Saw](Circular_Saw)
 
+# Metal-working, wood-working
+* [Welder](Welder)
+
 # Other Machines
 * [Sewing Machine Seiko TF-6B](Seiko-TF-6B)
 
 # Electronics
+* Soldering Irons
+* Oscilloscope
+* Benchtop Power Supplies
+
 We have several boxes of ICs, labeled by a number like Box 1 ... 9. A spreadsheet that was created a while back can be found [here](https://docs.google.com/spreadsheets/d/1dC9WG9Xty-1LYmaHQCRxGtUkz3LsiUHArEHI1y0IxR8/edit#gid=1173531795). 
