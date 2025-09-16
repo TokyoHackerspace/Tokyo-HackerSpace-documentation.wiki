@@ -1,4 +1,4 @@
-![](https://github.com/TokyoHackerspace/Tokyo-HackerSpace-documentation/blob/0fcd382d44a9558cb8fca297fe581fc5bff69b0e/Tools/Plotters/craftrobot2.jpg)
+![A craft robo](https://github.com/TokyoHackerspace/Tokyo-HackerSpace-documentation/blob/0fcd382d44a9558cb8fca297fe581fc5bff69b0e/Tools/Plotters/craftrobot2.jpg)
 
 THS has one, possibly two craft-robos. These are capable of both pen plotting and cutting, on roughly A4 width vinyl sheet or paper.
 These machines are very similar to a Cricut machine, though are older.
