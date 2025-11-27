@@ -39,7 +39,7 @@ For more information come visit us on either of our weekly meetings Tuesday or W
 
 # Support
 Members have THREE options for paying their membership:
-* Pay the box : There is a electronic machine to the left of the doorway in the office space. Insert 5000 yen (either a single bill, or 5x 1000 yen bills) in the red bill acceptor. Then press the "Pay membership" button. The machine will print out two receipts. One is for you to keep. Cut the receipt in half and write your name on the other half. Place this one in the donation box for THS. If you insert 10000 yen in the machine, you will need to pay two months membership. The machine cannot make change.
+* Try to catch MRE (Emery) at a Tuesday night meeting.
 * Direct Bank Transfer : Perform a direct transfer to our Japan Post account. Branch: 10010, Account: 51731481, トウキョウハッカースペース
 * PayPal : Send to @TokyoHackerSpace. 
 
