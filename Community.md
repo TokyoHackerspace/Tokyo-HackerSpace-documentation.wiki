@@ -40,13 +40,13 @@ For more information come visit us on either of our weekly meetings Tuesday or W
 # Support
 Members have THREE options for paying their membership:
 * Try to catch MRE (Emery) at a Tuesday night meeting.
-* Direct Bank Transfer : Perform a direct transfer to our Japan Post account. Branch: 10010, Account: 51731481, トウキョウハッカースペース
+* Direct Bank Transfer : Perform a direct transfer to our Japan Post account. Branch: 008.  Account: 10010, 51731481, トウキョウハッカースペース.  Usually, you only need branch 008 and account 5173148.
 * PayPal : Send to @TokyoHackerSpace. 
 
 ### Donations
 There are THREE options for making donations:
 * You can donate coins by putting them in the "donation box" sitting in front of the electronic machine.
-* Direct Bank Transfer : Perform a direct transfer to our Japan Post account. Branch: 10010, Account: 51731481, トウキョウハッカースペース
+* Direct Bank Transfer : Perform a direct transfer to our Japan Post account. Branch: 008.  Account: 10010, 51731481, トウキョウハッカースペース.  Usually, you only need branch 008 and account 5173148.
 * PayPal : Send to @TokyoHackerSpace. 
 
 ## Rules
