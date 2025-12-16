@@ -17,6 +17,7 @@ Here is our collection of tools documentation. We have tried to keep it organize
 * [Craft-Robo](Craft-Robo)
 
 # CNC
+* [MDX-40A](MDX-40A)
 * [PVC 2020 CNC "mini-CNC"](PVC2020CNC)
 * ~~[Shapeoko CNC](Shapeoko_CNC)~~ THS no longer owns this machine
 
